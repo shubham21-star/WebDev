@@ -350,4 +350,5 @@ btn.addEventListener('click', function(event){
         body.style.backgroundColour = 'white';
         body.style.colour = 'black';
     }
-})
+});
+
